@@ -2,7 +2,7 @@
 
 > Autonomous toy car project built around the ATMEGA328p — obstacle avoidance, motor control and remote programming.
 
-**Last updated:** 2026-12-04 03:58 UTC
+**Last updated:** 2026-12-05 11:37 UTC
 
 ---
 
